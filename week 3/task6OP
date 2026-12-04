@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double megabytes;
+    cout << "Enter the size in megabytes (MB): ";
+    cin >> megabytes;
+
+    double bits = megabytes * 1024 * 1024 * 8;
+
+    cout << megabytes << " MB is equivalent to " << bits << " bits." << endl;
+
+    return 0;
+}
